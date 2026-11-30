@@ -11,7 +11,9 @@ setup(
     package_data={'bdeivh': [os.path.join('', 'README.md'),
                                   os.path.join('models', '*.json'),
                                   os.path.join('models', '*.weights.h5'),
-                                  os.path.join('', 'LICENCE')]},
+                                  os.path.join('', 'LICENCE'),
+                                  os.path.join('', 'BDEIVH.png')
+                             ]},
     classifiers=[
         'Development Status :: 4 - Beta',
         'Environment :: Console',
@@ -20,7 +22,7 @@ setup(
         'Topic :: Software Development',
         'Topic :: Software Development :: Libraries :: Python Modules',
     ],
-    version='0.1.5',
+    version='0.1.6',
     description='Estimation of BDEIVH parameters from phylogenetic trees.',
     maintainer='Anna Zhukova',
     maintainer_email='anna.zhukova@pasteur.fr',

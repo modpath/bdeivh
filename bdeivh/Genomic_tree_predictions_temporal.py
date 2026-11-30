@@ -238,8 +238,7 @@ def predictions_to_dataframe(pred, resc_factor_real, q_hat=None):
 
 
 def predict_parameters(
-    encoded_file, sampling_probability, model_json_file, model_weights_file,
-    *, uncalibrated=False,
+    encoded_file, sampling_probability, model_json_file, model_weights_file, uncalibrated=False,
 ):
     q_hat = None if uncalibrated else load_cqr(model_weights_file)
     enc_real, resc_factor_real = load_encoded_tree(encoded_file)

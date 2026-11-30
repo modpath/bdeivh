@@ -192,10 +192,10 @@ The choice between the pretrained models for **30–49**, **50–149**, **150–
 ### Use with apptainer
 
 Once [apptainer](https://apptainer.org/docs/user/latest/quick_start.html#installation) is installed, 
-run the following command (update the version as needed, here v0.1.5 is used as an example):
+run the following command (update the version as needed, here v0.1.6 is used as an example):
 
 ```bash
-apptainer run docker://evolbioinfo/bdeivh:v0.1.5
+apptainer run docker://evolbioinfo/bdeivh:v0.1.6
 ```
 
 This will launch a terminal session within the container, 
@@ -224,3 +224,6 @@ The genomic prediction script exports raw model quantiles.
 Pretrained prediction starts directly from a dated tree. 
 To regenerate an estimator, follow the training/test/calibration workflows in the [tree_simulation](https://github.com/modpath/bdeivh/tree/main/tree_simulation) folder, 
 then run the DL model training/testing notebooks in the [bdeivh_training_testing](https://github.com/modpath/bdeivh/tree/main/bdeivh_training_testing) folder.
+Example test and calibration trees are provided in the [tree_simulation](https://github.com/modpath/bdeivh/tree/main/tree_simulation) folder:
+`OROV_test` and `OROV_calibrate` subfolders for OROV-like trees of sizes 30-49, 50-149, 150-249 and 250-350 tips (subfolders `30_50`, `50_150`, `150_250`, `250_350`), 
+and `TT_test` and `TT_calibrate` for idealistic transmission trees (same tree sizes and subfolder structure as for OROV).
